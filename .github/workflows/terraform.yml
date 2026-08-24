@@ -3,7 +3,7 @@ name: Terraform Pipeline
 on:
   push:
     branches:
-      - terraform-pipeline
+      - 'feture/terraform-pipelinenew'
 
   pull_request:
     branches:
